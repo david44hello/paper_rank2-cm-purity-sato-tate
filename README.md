@@ -1,7 +1,8 @@
 # Sato–Tate Breaks Free of Geometry over CM Fields with One Field Test
 
 **Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Release:** `v201` (December 17, 2026)
+**Release:** `v201` (December 17, 2026)  
+**Zenodo Concept DOI:** [10.5281/zenodo.25317707](https://doi.org/10.5281/zenodo.25317707)
 
 This repository contains the frozen manuscript (`v201`), public LaTeX source, pure-Mathlib Lean 4 formalization companion (`lean/` and `comparator/`), and `TauCeti` deepening companion (`lean_tauceti/`) for *Sato–Tate Breaks Free of Geometry over CM Fields with One Field Test*.
 
