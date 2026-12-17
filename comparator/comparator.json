@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Rank2CMPurity",
+  "definition_names": [],
+  "theorem_names": [
+    "Rank2CMPurity.lem_2_1_projective_trace_and_cm_intersection",
+    "Rank2CMPurity.lem_2_2_signed_digit_rigidity_and_dual_jumps",
+    "Rank2CMPurity.sec_2_4_and_5_weight_zero_shifts_and_laurent_recovery",
+    "Rank2CMPurity.sec_3_2_parity_polarization_and_g_n_homomorphism",
+    "Rank2CMPurity.lem_6_2_complete_intersection_domain_and_interpolation",
+    "Rank2CMPurity.sec_6_3_6_4_parahoric_index_bruhat_and_string_count",
+    "Rank2CMPurity.sec_7_1_deligne_langlands_power_limit_purity",
+    "Rank2CMPurity.sec_8_brauer_positivity_and_adjoint_reality_descent",
+    "Rank2CMPurity.nv_individual_paper_interfaces",
+    "Rank2CMPurity.nv_joint_paper_interface",
+    "Rank2CMPurity.prop_4_1_and_5_1_weight_zero_lifting_and_cyclic_extraction",
+    "Rank2CMPurity.prop_6_1_and_6_3_parahoric_patching_and_spherical_extraction",
+    "Rank2CMPurity.thm_A_and_thm_B_purity_criterion_and_sato_tate",
+    "Rank2CMPurity.thm_C_single_representation_bootstrap"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

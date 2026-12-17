@@ -1,0 +1,38 @@
+-- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
+module
+
+import Rank2CMPurity
+
+-- Part 1: 8 Unconditional Pure-Mathlib Core Engines
+#check @Rank2CMPurity.lem_2_1_projective_trace_and_cm_intersection
+#print axioms Rank2CMPurity.lem_2_1_projective_trace_and_cm_intersection
+#check @Rank2CMPurity.lem_2_2_signed_digit_rigidity_and_dual_jumps
+#print axioms Rank2CMPurity.lem_2_2_signed_digit_rigidity_and_dual_jumps
+#check @Rank2CMPurity.sec_2_4_and_5_weight_zero_shifts_and_laurent_recovery
+#print axioms Rank2CMPurity.sec_2_4_and_5_weight_zero_shifts_and_laurent_recovery
+#check @Rank2CMPurity.sec_3_2_parity_polarization_and_g_n_homomorphism
+#print axioms Rank2CMPurity.sec_3_2_parity_polarization_and_g_n_homomorphism
+#check @Rank2CMPurity.lem_6_2_complete_intersection_domain_and_interpolation
+#print axioms Rank2CMPurity.lem_6_2_complete_intersection_domain_and_interpolation
+#check @Rank2CMPurity.sec_6_3_6_4_parahoric_index_bruhat_and_string_count
+#print axioms Rank2CMPurity.sec_6_3_6_4_parahoric_index_bruhat_and_string_count
+#check @Rank2CMPurity.sec_7_1_deligne_langlands_power_limit_purity
+#print axioms Rank2CMPurity.sec_7_1_deligne_langlands_power_limit_purity
+#check @Rank2CMPurity.sec_8_brauer_positivity_and_adjoint_reality_descent
+#print axioms Rank2CMPurity.sec_8_brauer_positivity_and_adjoint_reality_descent
+
+-- Part 2: 2 Constructive Non-Vacuity / Consistency Witnesses
+#check @Rank2CMPurity.nv_individual_paper_interfaces
+#print axioms Rank2CMPurity.nv_individual_paper_interfaces
+#check @Rank2CMPurity.nv_joint_paper_interface
+#print axioms Rank2CMPurity.nv_joint_paper_interface
+
+-- Part 3: 4 Conditional Main-Theorem and Section-Pipeline Assemblies
+#check @Rank2CMPurity.prop_4_1_and_5_1_weight_zero_lifting_and_cyclic_extraction
+#print axioms Rank2CMPurity.prop_4_1_and_5_1_weight_zero_lifting_and_cyclic_extraction
+#check @Rank2CMPurity.prop_6_1_and_6_3_parahoric_patching_and_spherical_extraction
+#print axioms Rank2CMPurity.prop_6_1_and_6_3_parahoric_patching_and_spherical_extraction
+#check @Rank2CMPurity.thm_A_and_thm_B_purity_criterion_and_sato_tate
+#print axioms Rank2CMPurity.thm_A_and_thm_B_purity_criterion_and_sato_tate
+#check @Rank2CMPurity.thm_C_single_representation_bootstrap
+#print axioms Rank2CMPurity.thm_C_single_representation_bootstrap
